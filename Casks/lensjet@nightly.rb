@@ -1,6 +1,6 @@
 cask "lensjet@nightly" do
   version :latest
-  sha256 "d705f27f0380e0194fd1dd5febee3b690f1fc8857e11d0cba2f9d74bec0152ca" # macos_sha256
+  sha256 "1caeb41ac7c342543182827c70874fe0119c832391a8e8cbe16d6e5b0bdc657c" # macos_sha256
 
   url "https://github.com/alexpp90/photo-selector/releases/download/nightly-macos-desktop/photo-selector-macos-apple-silicon.zip"
   name "Lensjet (Nightly)"
