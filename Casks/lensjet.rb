@@ -1,6 +1,6 @@
 cask "lensjet" do
-  version "0.3.0"
-  sha256 "fad9eba6d274702e43c8d7cba5c848eed9e6601afc3c828f2be114448f6cab01" # macos_sha256
+  version "0.4.0"
+  sha256 "9deb73e05910187d941c1c8fd2041383696ce59b3dae103172d9ce623135eda0" # macos_sha256
 
   url "https://github.com/alexpp90/photo-selector/releases/download/macos-desktop-v#{version}/photo-selector-macos-apple-silicon.zip"
   name "Lensjet"
